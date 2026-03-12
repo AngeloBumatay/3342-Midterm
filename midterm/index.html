@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="./css/styles.css" />    
+  <!--Load Boostrap style sheet -->
+  <link rel="stylesheet" href="./bootstrap-4.0.0-dist/css/bootstrap.css">
+  <script src=""></script>
+  <title> &#127917; Random User Generator</title>
+</head>
+  <!--Load Bootsrap JS files-->
+  
+<body>
+  <div>
+      <!-- Navigation -->    
+      <nav class="navbar navbar-expand-lg navbar-light bg-light">
+        <a class="navbar-brand" href="#"></a>
+        <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+      
+        <div class="collapse navbar-collapse" id="navbarSupportedContent">
+          <ul class="navbar-nav mr-auto">
+            <li class="nav-item active">
+              <a class="nav-link" href="./index.html">Home<span class="sr-only">(current)</span></a>
+            </li>
+            <li class="nav-item active">
+              <a class="nav-link" href="https://github.com/AngeloBumatay?tab=repositories" target="_blank" rel="noopener noreferrer">Github</a>
+            <li class="nav-item active">
+              <button id="login-btn">
+                Login
+              </button>
+            </li>
+            <li class="nav-item active">
+              <button id="sign-up-btn">
+                Sign-Up
+              </button>
+            </li>
+          </ul>
+          <form class="form-inline my-2 my-lg-0">
+            <input class="form-control mr-sm-2" type="search" placeholder="Search" aria-label="Search">
+            <button class="btn btn-outline-success my-2 my-sm-0" type="submit">Search</button>
+          </form>
+        </div>
+      </nav>
+      <!-- TODO -->
+
+
+      <!-- Header -->
+      <div>
+        <h1>CSCI 3342 Midterm Exam</h1>
+        <h2>Random User Generator</h2>
+      </div>
+      
+      
+      <!-- Main Content: Profile Card -->    
+      <div class="profile-container">
+        <div class="profile">
+          <div class="image">
+            <img src="./images/user.jpg" />
+          </div>
+          <div class="details">
+            <p>Name: <span id="name">Full name</span></p>
+            <p>Email:
+              <span id="email">email@gmail.com</span>
+            </p>
+            <p>Location: <span id="address">Edinburg, TX</span></p>
+            <p>Age: <span id="age">30</span></p>
+          </div>
+        </div>
+      </div>
+      
+
+      <!-- Next Button -->
+      <div class="next">
+        <button style="color: yellow" id="next-btn" class="relative bg-black text-white px-4 py-2 rounded w-full my-4">
+          Next Profile
+        </button>
+      </div>
+  </div>  
+  <script src="./js/script.js"></script>
+  <script src="./bootstrap-4.0.0-dist/js/bootstrap.js"></script>
+</body>
+</html>
